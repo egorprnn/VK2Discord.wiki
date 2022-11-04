@@ -1,4 +1,4 @@
-**1.** [Вам потребуется установить **Node.js**](https://nodejs.org/en/download/current/).
+**1.** [Вам потребуется установить **Node.js** 19](https://nodejs.org/en/download/current/).
 
 ![](https://sun9-31.userapi.com/c851028/v851028014/1c1c38/QpgEnY8qbxQ.jpg)
 
