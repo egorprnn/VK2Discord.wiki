@@ -14,6 +14,8 @@
 
 `npm -v`
 
+Если этот вариант не помог, попробуйте другой: https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-debian-10#installing-node-using-the-node-version-manager
+
 Выберите нужный вариант для продолжения:
 
 * [У меня есть права администратора в группе и я хочу использовать Longpoll API](https://github.com/MrZillaGold/VK2Discord/wiki/%D0%A2%D0%BE%D0%BA%D0%B5%D0%BD-%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B0)
